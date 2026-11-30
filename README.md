@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Anvith G G 👋
 
-<!--
-**Anvith-G-G/Anvith-G-G** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+1st year CSE student at B M S College of engineering Bangalore 
 
-Here are some ideas to get you started:
+## About me
+I'm learning Python and AI, and I want to become an AI engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm doing
+- 🔭 Learning: Python, Git, DSA
+- 🎯 Goal: internship by year 2
+
+## Skills
+Python | Git | GitHub 
+
+## Contact
+anvigg@gmail.com
+
